@@ -1,0 +1,49 @@
+RECONSTRUCTED DESIGN HISTORY / ENGINEERING SPECIFICATION
+======================================================
+This is derived from original archive READMEs and conversation descriptions.
+It is NOT the original generator implementation or an exact recipe.
+
+Goal: as-printed convincing natural hardwood, no planned stain/paint/sanding.
+A1 mini, AMS Lite, 0.4 mm nozzle. Master 540 x 180 x 10 mm maximum, cut at
+X=180 and 360 into 3 panels, local XY origins, no repeating independent grain.
+The initial wall mount CAD was the motivating geometry, not the final plank.
+Colour and relief are actual material solids/terraces, not image decals.
+
+A: perspective-rectified live-edge slab photo, tableware excluded by crop,
+continuous 3:1 map; Wood049 displacement for additional surface detail.
+B: earlier figured hardwood reference photo, colour-derived relief.
+Four material classes, directional morphological cleanup; dark streaks,
+warm grain, broad ochre base and white highlights. Use continuous master
+coordinate system, then split. No synthetic circular knots intended.
+
+V1: documented raster morphology, 0.50 mm sampling (conversation), polygon
+boundary simplification, shared edges where valid. Jagged results at close
+zoom. V1 exact thresholds, structuring elements and quantization code unknown.
+V2: README states 0.25 mm source sampling, interpolated subpixel isocontours,
+0.09 mm simplification, rounded piecewise-linear BREP and island cleanup.
+V3: README states true quadratic B-spline corner rounding on shared curves,
+directional gap closing. Exact control points, knot choices, curve fitting,
+partition algorithm, morphology parameters and acceptance thresholds unknown.
+Open CASCADE 7.9 STEP header observed. Original dependency stack not recovered.
+
+Geometry: 9.04 mm substrate, decorative region 0.96 mm, top terraces at
+10.00/9.88/9.76 mm. Physical relief depths 0.12/0.24 mm. Individual material
+regions as extruded solids; material prefixes retained. Need to independently
+check shared interface coincidence, voids, overlap and cross-panel continuity.
+Target sustained width 0.7 mm, groove width 0.8 mm were design targets only;
+actual local minima not guaranteed. Material-map PNGs are visual reference,
+not a complete source for reconstructing 3D relief or original spline geometry.
+Mesh exports: original final README reports 0.035 mm linear deflection,
+0.25 rad angular deflection, per-solid vertex welding at six decimals;
+internal contact faces retained. OBJ uses named MTL materials; standard 3MF
+contains material resources and separate mesh bodies, not a sliced project.
+
+Test starting points: manufacturer PLA Wood profile; 0.12 mm layer height,
+0.42 mm top line width, Arachne, 25-30 mm/s top surface, monotonic lines
+parallel to grain, ironing and fuzzy skin off. These are trial settings, not
+validated production values. Review prime tower, full-bed adhesion, seams,
+purge behaviour, extrusion topology and colour mapping in actual slicer.
+
+Original palette locked after comparing alternatives. Digital HEX values are
+not measured printed swatches. Confirm with same-spool coupons, neutral light.
+No test print or measured realism score is available.

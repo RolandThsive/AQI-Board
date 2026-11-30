@@ -1,0 +1,273 @@
+{
+  "archive_crc_test": null,
+  "files": {
+    "Panel_3.step": {
+      "bytes": 26763482,
+      "sha256": "c3ae77fe7d176320d357a82b758f62202639b45c1c556274d35fa17c5e5b4b7e"
+    },
+    "MasterPanel.step": {
+      "bytes": 84829562,
+      "sha256": "5dc6cc7a2a802c258ba500ea56d00b59e9e5a69fc15d18aeed40a52b4334733d"
+    },
+    "Panel_2.step": {
+      "bytes": 28426434,
+      "sha256": "223672194d7c8aceb91052ffcc40683b7f8d8825a54b029ea76dee1e9921f2e2"
+    },
+    "Panel_1.step": {
+      "bytes": 24348126,
+      "sha256": "9b31acecca4bbb77c9b3cda86d78d90eeffdb58f5c2aa7b62b67aec224f1e17d"
+    },
+    "Panel_2.obj": {
+      "bytes": 25775287,
+      "sha256": "62d5a655d70b577c26cc1892372e89451623b759714ae044594c46aca9508777"
+    },
+    "MasterPanel.3mf": {
+      "bytes": 20195979,
+      "sha256": "1a489937cb01ca18e430f857db6b921c41a243337cce2ab94b24e5dd950d8158"
+    },
+    "Panel_3.3mf": {
+      "bytes": 6838577,
+      "sha256": "07ea4fe3fea375a7aa9470bb66f34022ac0a93dc55adcd47419f44e2f7aecb89"
+    },
+    "Panel_3.mtl": {
+      "bytes": 385,
+      "sha256": "5ea1276d639a118d20ba6ea84ea878fddd6f0b4e9601e0a9deb126c7a6e4791d"
+    },
+    "MasterPanel.mtl": {
+      "bytes": 385,
+      "sha256": "5ea1276d639a118d20ba6ea84ea878fddd6f0b4e9601e0a9deb126c7a6e4791d"
+    },
+    "Panel_2.3mf": {
+      "bytes": 7410835,
+      "sha256": "9b315b08548d213b703f7a89e0b621d3a0d1ced9ef9fe15b53874bf202ccb8da"
+    },
+    "MasterPanel.obj": {
+      "bytes": 71533933,
+      "sha256": "a88220ec08f1448a2913b87b087f838302d5013693adf9518854fa0ee90e8efd"
+    },
+    "Panel_1.mtl": {
+      "bytes": 385,
+      "sha256": "5ea1276d639a118d20ba6ea84ea878fddd6f0b4e9601e0a9deb126c7a6e4791d"
+    },
+    "Panel_1.obj": {
+      "bytes": 20464630,
+      "sha256": "565eee713ff5de36faa4154f0472ebc6218785ac9e3b52c784aff7f17c444c3e"
+    },
+    "Panel_2.mtl": {
+      "bytes": 385,
+      "sha256": "5ea1276d639a118d20ba6ea84ea878fddd6f0b4e9601e0a9deb126c7a6e4791d"
+    },
+    "Panel_1.3mf": {
+      "bytes": 5946909,
+      "sha256": "5b9fb85e0f37d72aa3aa3002590bde45dc71b594d6bcb997329cf9adb6459703"
+    },
+    "README.txt": {
+      "bytes": 7101,
+      "sha256": "4f12c6036a690345177b941104bc85bc6e19d296f5bee94be2c48a87f8d48ee0"
+    },
+    "Panel_3.obj": {
+      "bytes": 23541232,
+      "sha256": "5d5cfb0c040fd97b387f99e7e3ae3353eb03f087799c48659da6240bd9163215"
+    },
+    "Preview.jpg": {
+      "bytes": 364308,
+      "sha256": "028755f81698ac015be7d2bf5e31edf3998eda72cd3276f4c3a7b5a32b828d30"
+    },
+    "MaterialMap.png": {
+      "bytes": 107605,
+      "sha256": "deba59641cf7bc5f1250741a8d68b506127a172ca2ed0a3467c695976d15a3cd"
+    }
+  },
+  "original_v3_hash_matches": {
+    "Panel_3.step": true,
+    "MasterPanel.step": true,
+    "Panel_2.step": true,
+    "Panel_1.step": true,
+    "Preview.jpg": true,
+    "MaterialMap.png": true
+  },
+  "Panel_1": {
+    "obj": {
+      "objects": 186,
+      "vertices": 271038,
+      "faces": 541892
+    },
+    "material_group_counts": {
+      "OCHRE_YELLOW": 52,
+      "BLACK_WALNUT": 50,
+      "CLAY_BROWN": 54,
+      "WHITE_OAK": 30
+    },
+    "obj_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        180.0,
+        180.0,
+        10.0
+      ]
+    ],
+    "mtllib": "Panel_1.mtl",
+    "mtl_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "mtl_matches": true,
+    "3mf_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "3mf_matches": true,
+    "3mf_crc_test": null,
+    "step_entity_line_counts": {
+      "MANIFOLD_SOLID_BREP": 186,
+      "B_SPLINE_CURVE_WITH_KNOTS": 7420,
+      "PRODUCT": 187
+    }
+  },
+  "Panel_2": {
+    "obj": {
+      "objects": 237,
+      "vertices": 339626,
+      "faces": 679056
+    },
+    "material_group_counts": {
+      "OCHRE_YELLOW": 105,
+      "BLACK_WALNUT": 25,
+      "CLAY_BROWN": 80,
+      "WHITE_OAK": 27
+    },
+    "obj_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        180.0,
+        180.0,
+        10.0
+      ]
+    ],
+    "mtllib": "Panel_2.mtl",
+    "mtl_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "mtl_matches": true,
+    "3mf_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "3mf_matches": true,
+    "3mf_crc_test": null,
+    "step_entity_line_counts": {
+      "MANIFOLD_SOLID_BREP": 237,
+      "B_SPLINE_CURVE_WITH_KNOTS": 8770,
+      "PRODUCT": 238
+    }
+  },
+  "Panel_3": {
+    "obj": {
+      "objects": 212,
+      "vertices": 310666,
+      "faces": 621128
+    },
+    "material_group_counts": {
+      "OCHRE_YELLOW": 54,
+      "BLACK_WALNUT": 67,
+      "CLAY_BROWN": 72,
+      "WHITE_OAK": 19
+    },
+    "obj_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        180.0,
+        180.0,
+        10.0
+      ]
+    ],
+    "mtllib": "Panel_3.mtl",
+    "mtl_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "mtl_matches": true,
+    "3mf_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "3mf_matches": true,
+    "3mf_crc_test": null,
+    "step_entity_line_counts": {
+      "MANIFOLD_SOLID_BREP": 212,
+      "B_SPLINE_CURVE_WITH_KNOTS": 8180,
+      "PRODUCT": 213
+    }
+  },
+  "MasterPanel": {
+    "obj": {
+      "objects": 635,
+      "vertices": 921330,
+      "faces": 1842076
+    },
+    "material_group_counts": {
+      "OCHRE_YELLOW": 211,
+      "BLACK_WALNUT": 142,
+      "CLAY_BROWN": 206,
+      "WHITE_OAK": 76
+    },
+    "obj_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        540.0,
+        180.0,
+        10.0
+      ]
+    ],
+    "mtllib": "MasterPanel.mtl",
+    "mtl_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "mtl_matches": true,
+    "3mf_palette": {
+      "OCHRE_YELLOW": "#C98935",
+      "CLAY_BROWN": "#995F11",
+      "BLACK_WALNUT": "#4F3F24",
+      "WHITE_OAK": "#D6CCA3"
+    },
+    "3mf_matches": true,
+    "3mf_crc_test": null,
+    "step_entity_line_counts": {
+      "MANIFOLD_SOLID_BREP": 635,
+      "B_SPLINE_CURVE_WITH_KNOTS": 24370,
+      "PRODUCT": 639
+    }
+  }
+}

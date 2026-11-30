@@ -1,0 +1,37 @@
+Links discussed during development (not newly verified for this handoff).
+User-supplied project references:
+https://makerworld.com/en/models/2930238-parametric-wood-round-tray-lika-wood-collection
+https://makerworld.com/en/models/2490950-wooden-grain-texture-plank-and-texture
+https://makerworld.com/en/models/868884-add-wood-grain-effects-to-your-models-using-a-smal
+https://www.reddit.com/r/BambuLab/comments/1hefrmc/pla_wood_first_impressions/
+https://ambientcg.com/list?q=wood&sort=popular
+https://ambientcg.com/view?id=Wood009
+https://ambientcg.com/view?id=Wood029
+https://ambientcg.com/view?id=Wood049
+https://ambientcg.com/view?id=Wood063
+Maker examples and tools previously discussed:
+https://forum.bambulab.com/t/3d-printing-achieves-wooden-grain-no-need-3d-modeling/121021
+https://hackaday.com/tag/wood-grain/
+https://www.reddit.com/r/BambuLab/comments/1mqg5sm/
+https://www.reddit.com/r/3Dprinting/comments/1q8iqn5/my_experience_printing_wood/
+https://www.reddit.com/r/3Dprinting/comments/1ke08s3/sofa_cup_holder_remotephone_stand_printed_in_wood/
+https://www.reddit.com/r/3Dprinting/comments/1nknu3d/
+https://3dgo.app/models/makerworld/3217477
+https://bumpmesh.com/
+https://github.com/CNCKitchen/stlTexturizer
+https://www.ecoformed.com/dly
+https://kogilab.com/patterns/wood-grain/
+https://reskin3d.com/textures/wood-grain
+https://shop.thehueforge.com/pages/about-hueforge
+Academic precedents (not confirmed direct code inputs):
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10049863/
+https://www.cs.cornell.edu/projects/wood/
+https://www.ma-la.com/procedural_knots.html
+https://github.com/marialarsson/procedural_knots
+https://research.aalto.fi/en/publications/procedural-texturing-of-solid-wood-with-knots/
+https://make.kaist.ac.kr/project/2024-3dpyrography
+Manufacturer:
+https://us.store.bambulab.com/products/pla-wood
+https://asia.store.bambulab.com/products/pla-wood
+https://bambulab-us.myshopify.com/products/pla-wood
+https://wiki.bambulab.com/en/software/bambu-studio/import_obj
