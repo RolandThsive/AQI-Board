@@ -1,0 +1,28 @@
+newmtl WHITE_OAK
+Ka 0 0 0
+Kd 0.839216 0.788235 0.654902
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl OCHRE_YELLOW
+Ka 0 0 0
+Kd 0.819608 0.552941 0.231373
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl CLAY_BROWN
+Ka 0 0 0
+Kd 0.654902 0.396078 0.184314
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl ROSEWOOD
+Ka 0 0 0
+Kd 0.298039 0.141176 0.109804
+Ks 0 0 0
+d 1
+illum 1
+

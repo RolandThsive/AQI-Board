@@ -1,0 +1,616 @@
+{
+ "board": "A",
+ "title": "A Golden Slab",
+ "recommended": {
+  "palette": [
+   "WHITE_OAK",
+   "OCHRE_YELLOW",
+   "CLAY_BROWN",
+   "ROSEWOOD"
+  ],
+  "fidelity": {
+   "near": 6.29223108291626,
+   "far": 4.957056045532227,
+   "L_corr_1mm": 0.965709388256073
+  },
+  "printability": {
+   "materials": {
+    "WHITE_OAK": {
+     "area_pct": 7.94,
+     "thin_lt_0.45mm_pct": 0.028,
+     "thin_lt_0.5mm_pct": 0.028,
+     "thin_lt_0.6mm_pct": 0.451,
+     "components": 451,
+     "islands_lt_1mm2": 0
+    },
+    "OCHRE_YELLOW": {
+     "area_pct": 50.87,
+     "thin_lt_0.45mm_pct": 0.011,
+     "thin_lt_0.5mm_pct": 0.011,
+     "thin_lt_0.6mm_pct": 0.105,
+     "components": 375,
+     "islands_lt_1mm2": 0
+    },
+    "CLAY_BROWN": {
+     "area_pct": 34.37,
+     "thin_lt_0.45mm_pct": 0.016,
+     "thin_lt_0.5mm_pct": 0.016,
+     "thin_lt_0.6mm_pct": 0.18,
+     "components": 386,
+     "islands_lt_1mm2": 0
+    },
+    "ROSEWOOD": {
+     "area_pct": 6.82,
+     "thin_lt_0.45mm_pct": 0.04,
+     "thin_lt_0.5mm_pct": 0.04,
+     "thin_lt_0.6mm_pct": 0.396,
+     "components": 335,
+     "islands_lt_1mm2": 0
+    }
+   },
+   "layers": {
+    "level>=1": {
+     "area_pct": 88.76,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.38,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=2": {
+     "area_pct": 60.54,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.238,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=3": {
+     "area_pct": 34.54,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.109,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=4": {
+     "area_pct": 12.68,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.034,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    }
+   }
+  },
+  "area_pct": {
+   "WHITE_OAK": 7.94,
+   "OCHRE_YELLOW": 50.87,
+   "CLAY_BROWN": 34.37,
+   "ROSEWOOD": 6.82
+  }
+ },
+ "locked_v3": {
+  "palette": [
+   "WHITE_OAK",
+   "OCHRE_YELLOW",
+   "CLAY_BROWN",
+   "BLACK_WALNUT"
+  ],
+  "fidelity": {
+   "near": 6.577207565307617,
+   "far": 5.271794319152832,
+   "L_corr_1mm": 0.9687209725379944
+  },
+  "printability": {
+   "materials": {
+    "WHITE_OAK": {
+     "area_pct": 7.94,
+     "thin_lt_0.45mm_pct": 0.027,
+     "thin_lt_0.5mm_pct": 0.027,
+     "thin_lt_0.6mm_pct": 0.45,
+     "components": 451,
+     "islands_lt_1mm2": 0
+    },
+    "OCHRE_YELLOW": {
+     "area_pct": 50.89,
+     "thin_lt_0.45mm_pct": 0.011,
+     "thin_lt_0.5mm_pct": 0.011,
+     "thin_lt_0.6mm_pct": 0.104,
+     "components": 375,
+     "islands_lt_1mm2": 0
+    },
+    "CLAY_BROWN": {
+     "area_pct": 33.25,
+     "thin_lt_0.45mm_pct": 0.019,
+     "thin_lt_0.5mm_pct": 0.019,
+     "thin_lt_0.6mm_pct": 0.197,
+     "components": 390,
+     "islands_lt_1mm2": 0
+    },
+    "BLACK_WALNUT": {
+     "area_pct": 7.91,
+     "thin_lt_0.45mm_pct": 0.034,
+     "thin_lt_0.5mm_pct": 0.034,
+     "thin_lt_0.6mm_pct": 0.318,
+     "components": 310,
+     "islands_lt_1mm2": 0
+    }
+   },
+   "layers": {
+    "level>=1": {
+     "area_pct": 88.77,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.38,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=2": {
+     "area_pct": 60.5,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.242,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=3": {
+     "area_pct": 34.84,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.112,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    },
+    "level>=4": {
+     "area_pct": 12.97,
+     "ridge_thin_lt_0.5mm_pct": 0.0,
+     "groove_thin_lt_0.5mm_pct": 0.035,
+     "worst_material_thin_lt_0.5mm_pct": 0.0
+    }
+   }
+  },
+  "area_pct": {
+   "WHITE_OAK": 7.94,
+   "OCHRE_YELLOW": 50.89,
+   "CLAY_BROWN": 33.25,
+   "BLACK_WALNUT": 7.91
+  }
+ },
+ "geometry": {
+  "substrate_material": "OCHRE_YELLOW",
+  "panels": [
+   {
+    "panel": 1,
+    "x_range_mm": [
+     0.0,
+     180.0
+    ],
+    "solid_checks": {
+     "bodies": {
+      "WHITE_OAK": {
+       "triangles": 13440,
+       "mesh_volume_mm3": 348.226,
+       "analytic_volume_mm3": 348.226,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "OCHRE_YELLOW": {
+       "triangles": 356012,
+       "mesh_volume_mm3": 303074.777,
+       "analytic_volume_mm3": 303074.777,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "CLAY_BROWN": {
+       "triangles": 599920,
+       "mesh_volume_mm3": 13070.41,
+       "analytic_volume_mm3": 13070.41,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "ROSEWOOD": {
+       "triangles": 83696,
+       "mesh_volume_mm3": 3127.485,
+       "analytic_volume_mm3": 3127.485,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      }
+     },
+     "mesh_volume_sum_mm3": 319620.898,
+     "expected_volume_mm3": 319621.301,
+     "volume_error_mm3": -0.4035,
+     "partition": {
+      "panel_area_mm2": 32400.0,
+      "sum_region_area_mm2": 32400.0,
+      "pairwise_region_overlap_mm2": 0.0,
+      "layer_gap_mm2": [
+       -0.0,
+       0.0,
+       0.0,
+       -0.0,
+       -0.0
+      ]
+     }
+    },
+    "raster_printability": {
+     "materials": {
+      "WHITE_OAK": {
+       "area_pct": 1.69,
+       "thin_lt_0.45mm_pct": 0.026,
+       "thin_lt_0.5mm_pct": 0.026,
+       "thin_lt_0.6mm_pct": 0.924,
+       "components": 76,
+       "islands_lt_1mm2": 3
+      },
+      "OCHRE_YELLOW": {
+       "area_pct": 42.2,
+       "thin_lt_0.45mm_pct": 0.005,
+       "thin_lt_0.5mm_pct": 0.005,
+       "thin_lt_0.6mm_pct": 0.119,
+       "components": 187,
+       "islands_lt_1mm2": 3
+      },
+      "CLAY_BROWN": {
+       "area_pct": 46.01,
+       "thin_lt_0.45mm_pct": 0.007,
+       "thin_lt_0.5mm_pct": 0.007,
+       "thin_lt_0.6mm_pct": 0.108,
+       "components": 110,
+       "islands_lt_1mm2": 0
+      },
+      "ROSEWOOD": {
+       "area_pct": 10.1,
+       "thin_lt_0.45mm_pct": 0.018,
+       "thin_lt_0.5mm_pct": 0.018,
+       "thin_lt_0.6mm_pct": 0.269,
+       "components": 103,
+       "islands_lt_1mm2": 0
+      }
+     },
+     "layers": {
+      "level>=1": {
+       "area_pct": 96.39,
+       "ridge_thin_lt_0.5mm_pct": 0.0,
+       "groove_thin_lt_0.5mm_pct": 0.703,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      },
+      "level>=2": {
+       "area_pct": 70.08,
+       "ridge_thin_lt_0.5mm_pct": 0.001,
+       "groove_thin_lt_0.5mm_pct": 0.252,
+       "worst_material_thin_lt_0.5mm_pct": 0.005
+      },
+      "level>=3": {
+       "area_pct": 46.73,
+       "ridge_thin_lt_0.5mm_pct": 0.001,
+       "groove_thin_lt_0.5mm_pct": 0.115,
+       "worst_material_thin_lt_0.5mm_pct": 0.001
+      },
+      "level>=4": {
+       "area_pct": 17.85,
+       "ridge_thin_lt_0.5mm_pct": 0.0,
+       "groove_thin_lt_0.5mm_pct": 0.036,
+       "worst_material_thin_lt_0.5mm_pct": 0.001
+      }
+     }
+    },
+    "seconds": 27.3,
+    "terrace_area_mm2": [
+     32400.0,
+     31238.17,
+     22717.63,
+     15136.88,
+     5773.59
+    ]
+   },
+   {
+    "panel": 2,
+    "x_range_mm": [
+     180.0,
+     360.0
+    ],
+    "solid_checks": {
+     "bodies": {
+      "WHITE_OAK": {
+       "triangles": 48328,
+       "mesh_volume_mm3": 1356.869,
+       "analytic_volume_mm3": 1356.869,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "OCHRE_YELLOW": {
+       "triangles": 596700,
+       "mesh_volume_mm3": 306720.048,
+       "analytic_volume_mm3": 306720.048,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "CLAY_BROWN": {
+       "triangles": 475944,
+       "mesh_volume_mm3": 8932.61,
+       "analytic_volume_mm3": 8932.61,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "ROSEWOOD": {
+       "triangles": 51468,
+       "mesh_volume_mm3": 1511.778,
+       "analytic_volume_mm3": 1511.778,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      }
+     },
+     "mesh_volume_sum_mm3": 318521.305,
+     "expected_volume_mm3": 318521.718,
+     "volume_error_mm3": -0.4138,
+     "partition": {
+      "panel_area_mm2": 32400.0,
+      "sum_region_area_mm2": 32400.0,
+      "pairwise_region_overlap_mm2": 0.0,
+      "layer_gap_mm2": [
+       -0.0,
+       0.0,
+       0.0,
+       -0.0,
+       -0.0
+      ]
+     }
+    },
+    "raster_printability": {
+     "materials": {
+      "WHITE_OAK": {
+       "area_pct": 6.57,
+       "thin_lt_0.45mm_pct": 0.013,
+       "thin_lt_0.5mm_pct": 0.013,
+       "thin_lt_0.6mm_pct": 0.492,
+       "components": 153,
+       "islands_lt_1mm2": 1
+      },
+      "OCHRE_YELLOW": {
+       "area_pct": 57.12,
+       "thin_lt_0.45mm_pct": 0.006,
+       "thin_lt_0.5mm_pct": 0.006,
+       "thin_lt_0.6mm_pct": 0.069,
+       "components": 101,
+       "islands_lt_1mm2": 1
+      },
+      "CLAY_BROWN": {
+       "area_pct": 31.42,
+       "thin_lt_0.45mm_pct": 0.014,
+       "thin_lt_0.5mm_pct": 0.014,
+       "thin_lt_0.6mm_pct": 0.19,
+       "components": 145,
+       "islands_lt_1mm2": 5
+      },
+      "ROSEWOOD": {
+       "area_pct": 4.89,
+       "thin_lt_0.45mm_pct": 0.038,
+       "thin_lt_0.5mm_pct": 0.038,
+       "thin_lt_0.6mm_pct": 0.455,
+       "components": 98,
+       "islands_lt_1mm2": 1
+      }
+     },
+     "layers": {
+      "level>=1": {
+       "area_pct": 89.81,
+       "ridge_thin_lt_0.5mm_pct": 0.001,
+       "groove_thin_lt_0.5mm_pct": 0.352,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      },
+      "level>=2": {
+       "area_pct": 57.63,
+       "ridge_thin_lt_0.5mm_pct": 0.001,
+       "groove_thin_lt_0.5mm_pct": 0.215,
+       "worst_material_thin_lt_0.5mm_pct": 0.001
+      },
+      "level>=3": {
+       "area_pct": 30.65,
+       "ridge_thin_lt_0.5mm_pct": 0.002,
+       "groove_thin_lt_0.5mm_pct": 0.092,
+       "worst_material_thin_lt_0.5mm_pct": 0.008
+      },
+      "level>=4": {
+       "area_pct": 10.57,
+       "ridge_thin_lt_0.5mm_pct": 0.002,
+       "groove_thin_lt_0.5mm_pct": 0.029,
+       "worst_material_thin_lt_0.5mm_pct": 0.005
+      }
+     }
+    },
+    "seconds": 29.9,
+    "terrace_area_mm2": [
+     32400.0,
+     29111.43,
+     18678.62,
+     9919.91,
+     3411.51
+    ]
+   },
+   {
+    "panel": 3,
+    "x_range_mm": [
+     360.0,
+     540.0
+    ],
+    "solid_checks": {
+     "bodies": {
+      "WHITE_OAK": {
+       "triangles": 96220,
+       "mesh_volume_mm3": 3219.282,
+       "analytic_volume_mm3": 3219.282,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "OCHRE_YELLOW": {
+       "triangles": 740388,
+       "mesh_volume_mm3": 305864.466,
+       "analytic_volume_mm3": 305864.466,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "CLAY_BROWN": {
+       "triangles": 487980,
+       "mesh_volume_mm3": 7263.84,
+       "analytic_volume_mm3": 7263.84,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      },
+      "ROSEWOOD": {
+       "triangles": 77576,
+       "mesh_volume_mm3": 1687.628,
+       "analytic_volume_mm3": 1687.628,
+       "open_edges": 0,
+       "nonmanifold_edges": 0
+      }
+     },
+     "mesh_volume_sum_mm3": 318035.216,
+     "expected_volume_mm3": 318035.64,
+     "volume_error_mm3": -0.4243,
+     "partition": {
+      "panel_area_mm2": 32400.0,
+      "sum_region_area_mm2": 32400.0,
+      "pairwise_region_overlap_mm2": 0.0,
+      "layer_gap_mm2": [
+       -0.0,
+       0.0,
+       0.0,
+       0.0,
+       -0.0
+      ]
+     }
+    },
+    "raster_printability": {
+     "materials": {
+      "WHITE_OAK": {
+       "area_pct": 15.57,
+       "thin_lt_0.45mm_pct": 0.037,
+       "thin_lt_0.5mm_pct": 0.037,
+       "thin_lt_0.6mm_pct": 0.387,
+       "components": 256,
+       "islands_lt_1mm2": 1
+      },
+      "OCHRE_YELLOW": {
+       "area_pct": 53.3,
+       "thin_lt_0.45mm_pct": 0.022,
+       "thin_lt_0.5mm_pct": 0.022,
+       "thin_lt_0.6mm_pct": 0.135,
+       "components": 133,
+       "islands_lt_1mm2": 0
+      },
+      "CLAY_BROWN": {
+       "area_pct": 25.66,
+       "thin_lt_0.45mm_pct": 0.039,
+       "thin_lt_0.5mm_pct": 0.039,
+       "thin_lt_0.6mm_pct": 0.303,
+       "components": 174,
+       "islands_lt_1mm2": 0
+      },
+      "ROSEWOOD": {
+       "area_pct": 5.48,
+       "thin_lt_0.45mm_pct": 0.084,
+       "thin_lt_0.5mm_pct": 0.084,
+       "thin_lt_0.6mm_pct": 0.58,
+       "components": 143,
+       "islands_lt_1mm2": 1
+      }
+     },
+     "layers": {
+      "level>=1": {
+       "area_pct": 80.09,
+       "ridge_thin_lt_0.5mm_pct": 0.0,
+       "groove_thin_lt_0.5mm_pct": 0.34,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      },
+      "level>=2": {
+       "area_pct": 53.92,
+       "ridge_thin_lt_0.5mm_pct": 0.0,
+       "groove_thin_lt_0.5mm_pct": 0.251,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      },
+      "level>=3": {
+       "area_pct": 26.25,
+       "ridge_thin_lt_0.5mm_pct": 0.0,
+       "groove_thin_lt_0.5mm_pct": 0.121,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      },
+      "level>=4": {
+       "area_pct": 9.64,
+       "ridge_thin_lt_0.5mm_pct": 0.001,
+       "groove_thin_lt_0.5mm_pct": 0.037,
+       "worst_material_thin_lt_0.5mm_pct": 0.002
+      }
+     }
+    },
+    "seconds": 33.7,
+    "terrace_area_mm2": [
+     32400.0,
+     25964.07,
+     17478.64,
+     8492.06,
+     3110.73
+    ]
+   }
+  ],
+  "seam_continuity": {
+   "180mm": 99.861,
+   "360mm": 99.902
+  }
+ },
+ "seconds": 171.3,
+ "config": {
+  "length_mm": 540.0,
+  "width_mm": 180.0,
+  "thickness_mm": 10.0,
+  "panel_seams_mm": [
+   180.0,
+   360.0
+  ],
+  "deco_bottom_mm": 9.04,
+  "level_step_mm": 0.08,
+  "n_levels": 5,
+  "res_field_mm": 0.2,
+  "res_mm": 0.1,
+  "min_width_mm": 0.6,
+  "min_island_mm2": 1.0,
+  "boundary_smooth_px": 1.0,
+  "sigma_grad_mm": 0.6,
+  "sigma_int_mm": 3.0,
+  "orient_smooth_mm": 2.0,
+  "orient_prior": 0.12,
+  "macro_lic_half_mm": 3.0,
+  "macro_blur_mm": 0.25,
+  "illum_flatten": 0.35,
+  "illum_sigma_mm": 70.0,
+  "exposure": 1.0,
+  "contrast": 1.1,
+  "noise_sigmas_mm": [
+   0.3,
+   0.6,
+   1.2
+  ],
+  "noise_weights": [
+   0.45,
+   0.35,
+   0.2
+  ],
+  "fibre_lic_half_mm": 9.0,
+  "seed": 7,
+  "detail_gain": 0.2,
+  "detail_sigma_mm": 1.5,
+  "ring_spacing_mm": 2.6,
+  "ring_spacing_var": 0.25,
+  "ring_width_sigma": 0.35,
+  "ring_rise": 0.68,
+  "phase_warp": 0.12,
+  "w_tri": 0.66,
+  "w_photo": 0.16,
+  "w_fibre": 0.18,
+  "photo_band_mm": [
+   0.35,
+   1.6
+  ],
+  "relief_weights": {
+   "label": 0.5,
+   "ring": 0.35,
+   "macro": 0.15
+  },
+  "level_fractions": [
+   0.14,
+   0.22,
+   0.26,
+   0.22,
+   0.16
+  ],
+  "pores": 0.0,
+  "title": "A Golden Slab",
+  "source": "src/A_source_slab.png"
+ }
+}
