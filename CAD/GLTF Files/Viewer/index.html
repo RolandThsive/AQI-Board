@@ -93,7 +93,7 @@ function words(){
   $('say').className='';$('say').innerHTML=`<b>${name}, ${PLATES[i][1].replace('Original','original').replace('Modified','modified')}.</b> `+(c<.02?'Flat on the bed.':`Corners up to ${mm(c)} mm, sides up to ${mm(s)} mm.`);
 }
 function show(){
-  draw();const p=PLATES.find(q=>q[0]===now.plate),src=`../3D_models/${MOUNTS.find(m=>m[0]===now.mount)[1]}_Mount_${p[2]}${now.look==='surface'?'_Surface':''}.glb`;
+  draw();const p=PLATES.find(q=>q[0]===now.plate),mount=MOUNTS.find(m=>m[0]===now.mount)[1],src=`../3D_models/${mount}%20Mount/${p[2].split('_')[0]}/${mount}_Mount_${p[2]}${now.look==='surface'?'_Surface':''}.glb`;
   history.replaceState(null,'','#'+now.mount+'-'+now.plate+(now.look==='wireframe'?'-wireframe':''));
   if(src===shown){words();return}
   if(shown&&mv.getCameraOrbit)keep=[mv.getCameraOrbit().toString(),mv.getCameraTarget().toString(),mv.getFieldOfView()+'deg'];

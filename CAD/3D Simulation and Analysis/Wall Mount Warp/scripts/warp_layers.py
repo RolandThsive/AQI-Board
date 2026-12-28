@@ -23,7 +23,7 @@ from scipy.spatial import ConvexHull
 import platewarp as pw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'CAD', 'Step Files'))
+STEPS = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'Step Files'))
 BED, ROOM, SET = 65.0, 30.0, 65.0                    # bed, room air, temperature at which PLA starts to hold its shape
 LET_GO, LEG = 5.0, 85.0                              # the corners of the originals: print height at which they let go, length along each side
 P = replace(pw.Par(), Tbed=BED, Tair=ROOM, Ts=SET, lump=1)

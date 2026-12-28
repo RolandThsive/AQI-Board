@@ -12,7 +12,7 @@ Every plate is analysed twice:
 
 > **Status:** a computer model, tuned to what two prints did: the original thermometer mount warped at its four corners only, by about 1 mm, and the modified hygrometer mount came out with no warp at all. The other four plates are computed the same way and have not been checked against a print.
 
-The animated models are in [`CAD/GLTF Files`](../../CAD/GLTF%20Files/README.md), the plates in [`CAD/Step Files`](../../CAD/Step%20Files).
+The animated models are in [`CAD/GLTF Files`](../../GLTF%20Files/README.md), the plates in [`CAD/Step Files`](../../Step%20Files).
 
 ![The lift of all six plates](pictures/01_lift_maps.png)
 
@@ -166,7 +166,7 @@ At another bed or room temperature the corners are taken to let go at the same p
 
 ```
 pip install numpy scipy pandas matplotlib cadquery gmsh pillow vtk
-cd "3D Simulation and Analysis/Wall Mount Warp/scripts"
+cd "CAD/3D Simulation and Analysis/Wall Mount Warp/scripts"
 python warp_layers.py --out results                    # all six plates, about 9 minutes; also writes the tables of ../data
 python make_all_glbs.py results glb                    # the 24 GLB models and their settings files
 python make_pictures.py pictures results               # figures 1, 3 and 4
