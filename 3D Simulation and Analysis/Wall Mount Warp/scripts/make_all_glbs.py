@@ -4,7 +4,7 @@
 
 Writes NAME.glb and NAME.txt (the 47 settings of the Model Viewer Editor, one "attribute = value" per line). The posters come
 from the editor itself: open the GLB together with its .txt there and press "Download Poster + Parameters".
-Needs numpy, scipy, gmsh and Pillow, and the Inter font for the labels (or change the font path in make_glb.py).
+Needs numpy, scipy, cadquery, gmsh and Pillow, and the Inter font for the labels (or change the font path in make_glb.py).
 """
 import os, sys
 from make_glb import build

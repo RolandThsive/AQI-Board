@@ -25,7 +25,7 @@ if not os.path.isfile(os.path.join(here, '%s_%s.vtu' % (PLATE, STATES[0]))):
                        "e.g. FOLDER = r'C:\\...\\Wall Mount Warp\\paraview'" % here)
 
 TITLE = {'Bed65': 'on the 65 C bed', 'Cooled30': 'cooled to 30 C'}
-COLOURS = ['#d5d1c8', '#f0cf86', '#ee9c47', '#d85a32', '#a0222d', '#560e2e']           # 0 to 1.2 mm, the same as in the GLB files
+COLOURS = ['#d5d1c8', '#f0cf86', '#ee9c47', '#d85a32', '#a0222d', '#560e2e']           # 0 to 1.2 mm
 points = []
 for i, c in enumerate(COLOURS):
     points += [1.2 * i / 5, int(c[1:3], 16) / 255.0, int(c[3:5], 16) / 255.0, int(c[5:7], 16) / 255.0]
