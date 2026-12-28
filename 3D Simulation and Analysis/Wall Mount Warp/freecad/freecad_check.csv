@@ -1,0 +1,97 @@
+plate,analysis,place,freecad_mm,layer_model_mm,nodes,seconds
+Thermometer_Original,Bed65,top left,1.165,1.153,99032,61
+Thermometer_Original,Bed65,top right,1.163,1.151,99032,61
+Thermometer_Original,Bed65,bottom left,1.090,1.101,99032,61
+Thermometer_Original,Bed65,bottom right,1.086,1.106,99032,61
+Thermometer_Original,Bed65,top,0.117,0.164,99032,61
+Thermometer_Original,Bed65,right,0.095,0.150,99032,61
+Thermometer_Original,Bed65,bottom,0.111,0.152,99032,61
+Thermometer_Original,Bed65,left,0.095,0.150,99032,61
+Thermometer_Original,Cooled30,top left,0.894,0.857,99015,51
+Thermometer_Original,Cooled30,top right,0.904,0.856,99015,51
+Thermometer_Original,Cooled30,bottom left,0.766,0.820,99015,51
+Thermometer_Original,Cooled30,bottom right,0.798,0.837,99015,51
+Thermometer_Original,Cooled30,top,0.338,0.196,99015,51
+Thermometer_Original,Cooled30,right,0.318,0.211,99015,51
+Thermometer_Original,Cooled30,bottom,0.310,0.184,99015,51
+Thermometer_Original,Cooled30,left,0.303,0.207,99015,51
+Thermometer_Modified,Bed65,top left,0.000,0.002,82554,77
+Thermometer_Modified,Bed65,top right,0.000,0.002,82554,77
+Thermometer_Modified,Bed65,bottom left,0.000,0.002,82554,77
+Thermometer_Modified,Bed65,bottom right,0.000,0.002,82554,77
+Thermometer_Modified,Bed65,top,0.000,0.001,82554,77
+Thermometer_Modified,Bed65,right,0.000,0.001,82554,77
+Thermometer_Modified,Bed65,bottom,0.000,0.005,82554,77
+Thermometer_Modified,Bed65,left,0.000,0.001,82554,77
+Thermometer_Modified,Cooled30,top left,0.166,0.141,82537,49
+Thermometer_Modified,Cooled30,top right,0.164,0.147,82537,49
+Thermometer_Modified,Cooled30,bottom left,0.153,0.167,82537,49
+Thermometer_Modified,Cooled30,bottom right,0.149,0.176,82537,49
+Thermometer_Modified,Cooled30,top,0.094,0.076,82537,49
+Thermometer_Modified,Cooled30,right,0.078,0.147,82537,49
+Thermometer_Modified,Cooled30,bottom,0.096,0.063,82537,49
+Thermometer_Modified,Cooled30,left,0.079,0.141,82537,49
+VOC_Original,Bed65,top left,1.195,1.166,95378,59
+VOC_Original,Bed65,top right,1.195,1.166,95378,59
+VOC_Original,Bed65,bottom left,1.142,1.126,95378,59
+VOC_Original,Bed65,bottom right,1.142,1.125,95378,59
+VOC_Original,Bed65,top,0.116,0.162,95378,59
+VOC_Original,Bed65,right,0.108,0.156,95378,59
+VOC_Original,Bed65,bottom,0.109,0.141,95378,59
+VOC_Original,Bed65,left,0.108,0.156,95378,59
+VOC_Original,Cooled30,top left,0.969,0.847,95266,57
+VOC_Original,Cooled30,top right,0.935,0.847,95266,57
+VOC_Original,Cooled30,bottom left,0.836,0.810,95266,57
+VOC_Original,Cooled30,bottom right,0.803,0.809,95266,57
+VOC_Original,Cooled30,top,0.352,0.197,95266,57
+VOC_Original,Cooled30,right,0.364,0.193,95266,57
+VOC_Original,Cooled30,bottom,0.326,0.166,95266,57
+VOC_Original,Cooled30,left,0.398,0.193,95266,57
+VOC_Modified,Bed65,top left,0.000,0.002,69999,63
+VOC_Modified,Bed65,top right,0.000,0.002,69999,63
+VOC_Modified,Bed65,bottom left,0.000,0.002,69999,63
+VOC_Modified,Bed65,bottom right,0.000,0.002,69999,63
+VOC_Modified,Bed65,top,0.000,0.001,69999,63
+VOC_Modified,Bed65,right,0.000,0.001,69999,63
+VOC_Modified,Bed65,bottom,0.000,0.005,69999,63
+VOC_Modified,Bed65,left,0.000,0.001,69999,63
+VOC_Modified,Cooled30,top left,0.160,0.150,70006,62
+VOC_Modified,Cooled30,top right,0.160,0.150,70006,62
+VOC_Modified,Cooled30,bottom left,0.154,0.143,70006,62
+VOC_Modified,Cooled30,bottom right,0.154,0.143,70006,62
+VOC_Modified,Cooled30,top,0.088,0.094,70006,62
+VOC_Modified,Cooled30,right,0.082,0.098,70006,62
+VOC_Modified,Cooled30,bottom,0.096,0.053,70006,62
+VOC_Modified,Cooled30,left,0.082,0.099,70006,62
+Hygrometer_Original,Bed65,top left,1.166,1.153,99540,76
+Hygrometer_Original,Bed65,top right,1.167,1.156,99540,76
+Hygrometer_Original,Bed65,bottom left,1.088,1.104,99540,76
+Hygrometer_Original,Bed65,bottom right,1.088,1.105,99540,76
+Hygrometer_Original,Bed65,top,0.118,0.165,99540,76
+Hygrometer_Original,Bed65,right,0.095,0.150,99540,76
+Hygrometer_Original,Bed65,bottom,0.110,0.151,99540,76
+Hygrometer_Original,Bed65,left,0.095,0.150,99540,76
+Hygrometer_Original,Cooled30,top left,0.850,0.840,99470,68
+Hygrometer_Original,Cooled30,top right,0.815,0.851,99470,68
+Hygrometer_Original,Cooled30,bottom left,0.866,0.858,99470,68
+Hygrometer_Original,Cooled30,bottom right,0.723,0.839,99470,68
+Hygrometer_Original,Cooled30,top,0.304,0.188,99470,68
+Hygrometer_Original,Cooled30,right,0.235,0.205,99470,68
+Hygrometer_Original,Cooled30,bottom,0.365,0.203,99470,68
+Hygrometer_Original,Cooled30,left,0.301,0.210,99470,68
+Hygrometer_Modified,Bed65,top left,0.000,0.002,80527,79
+Hygrometer_Modified,Bed65,top right,0.000,0.002,80527,79
+Hygrometer_Modified,Bed65,bottom left,0.000,0.002,80527,79
+Hygrometer_Modified,Bed65,bottom right,0.000,0.002,80527,79
+Hygrometer_Modified,Bed65,top,0.000,0.001,80527,79
+Hygrometer_Modified,Bed65,right,0.000,0.001,80527,79
+Hygrometer_Modified,Bed65,bottom,0.000,0.005,80527,79
+Hygrometer_Modified,Bed65,left,0.000,0.001,80527,79
+Hygrometer_Modified,Cooled30,top left,0.168,0.118,80453,75
+Hygrometer_Modified,Cooled30,top right,0.169,0.132,80453,75
+Hygrometer_Modified,Cooled30,bottom left,0.143,0.201,80453,75
+Hygrometer_Modified,Cooled30,bottom right,0.157,0.183,80453,75
+Hygrometer_Modified,Cooled30,top,0.095,0.066,80453,75
+Hygrometer_Modified,Cooled30,right,0.083,0.144,80453,75
+Hygrometer_Modified,Cooled30,bottom,0.096,0.083,80453,75
+Hygrometer_Modified,Cooled30,left,0.080,0.154,80453,75

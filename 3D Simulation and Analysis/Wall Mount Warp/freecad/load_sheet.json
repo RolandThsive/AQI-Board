@@ -1,0 +1,217 @@
+{
+ "note": "Load sheet of WallMount_Warp_FEM.FCMacro. mm, C, MPa, W/m2K; expansion coefficients in 1e-6 per C.",
+ "corner_leg_mm": 85.0,
+ "slab_heights_mm": [
+  0,
+  1,
+  3,
+  5,
+  7
+ ],
+ "bed_C": 65.0,
+ "room_C": 30.0,
+ "set_temp_C": 65.0,
+ "films_W_m2K": {
+  "bed": 500.0,
+  "under_loose_corners": 200.0,
+  "air": 15.0
+ },
+ "pla": {
+  "nu": 0.36,
+  "density_kg_m3": 1240.0,
+  "conductivity_W_mK": 0.16,
+  "specific_heat_J_kgK": 1800.0
+ },
+ "states": {
+  "Bed65": {
+   "E_MPa": 2000.0,
+   "alpha_middle_1e-6": 70.0,
+   "alpha_corner_1e-6": [
+    89.6,
+    84.4,
+    108.7,
+    189.1
+   ],
+   "alpha_plate_1e-6": [
+    70.0,
+    70.0,
+    70.0,
+    70.0
+   ]
+  },
+  "Cooled30": {
+   "E_MPa": 2925.0,
+   "alpha_middle_1e-6": 64.0,
+   "alpha_corner_1e-6": [
+    64.5,
+    68.1,
+    80.7,
+    111.6
+   ],
+   "alpha_plate_1e-6": [
+    64.1,
+    64.3,
+    65.5,
+    67.9
+   ]
+  }
+ },
+ "plates": {
+  "Thermometer_Original": {
+   "step": "Thermometer_Mount_Original.step",
+   "corners_let_go": true,
+   "reference": {
+    "Bed65": {
+     "top left": 1.153,
+     "top right": 1.151,
+     "bottom left": 1.101,
+     "bottom right": 1.106,
+     "top": 0.164,
+     "bottom": 0.152,
+     "left": 0.15,
+     "right": 0.15
+    },
+    "Cooled30": {
+     "top left": 0.857,
+     "top right": 0.856,
+     "bottom left": 0.82,
+     "bottom right": 0.837,
+     "top": 0.196,
+     "bottom": 0.184,
+     "left": 0.207,
+     "right": 0.211
+    }
+   }
+  },
+  "Thermometer_Modified": {
+   "step": "Thermometer_Mount_Modified.step",
+   "corners_let_go": false,
+   "reference": {
+    "Bed65": {
+     "top left": 0.002,
+     "top right": 0.002,
+     "bottom left": 0.002,
+     "bottom right": 0.002,
+     "top": 0.001,
+     "bottom": 0.005,
+     "left": 0.001,
+     "right": 0.001
+    },
+    "Cooled30": {
+     "top left": 0.141,
+     "top right": 0.147,
+     "bottom left": 0.167,
+     "bottom right": 0.176,
+     "top": 0.076,
+     "bottom": 0.063,
+     "left": 0.141,
+     "right": 0.147
+    }
+   }
+  },
+  "VOC_Original": {
+   "step": "VOC_Mount_Original.step",
+   "corners_let_go": true,
+   "reference": {
+    "Bed65": {
+     "top left": 1.166,
+     "top right": 1.166,
+     "bottom left": 1.126,
+     "bottom right": 1.125,
+     "top": 0.162,
+     "bottom": 0.141,
+     "left": 0.156,
+     "right": 0.156
+    },
+    "Cooled30": {
+     "top left": 0.847,
+     "top right": 0.847,
+     "bottom left": 0.81,
+     "bottom right": 0.809,
+     "top": 0.197,
+     "bottom": 0.166,
+     "left": 0.193,
+     "right": 0.193
+    }
+   }
+  },
+  "VOC_Modified": {
+   "step": "VOC_Mount_Modified.step",
+   "corners_let_go": false,
+   "reference": {
+    "Bed65": {
+     "top left": 0.002,
+     "top right": 0.002,
+     "bottom left": 0.002,
+     "bottom right": 0.002,
+     "top": 0.001,
+     "bottom": 0.005,
+     "left": 0.001,
+     "right": 0.001
+    },
+    "Cooled30": {
+     "top left": 0.15,
+     "top right": 0.15,
+     "bottom left": 0.143,
+     "bottom right": 0.143,
+     "top": 0.094,
+     "bottom": 0.053,
+     "left": 0.099,
+     "right": 0.098
+    }
+   }
+  },
+  "Hygrometer_Original": {
+   "step": "Hygrometer_Mount_Original.step",
+   "corners_let_go": true,
+   "reference": {
+    "Bed65": {
+     "top left": 1.153,
+     "top right": 1.156,
+     "bottom left": 1.104,
+     "bottom right": 1.105,
+     "top": 0.165,
+     "bottom": 0.151,
+     "left": 0.15,
+     "right": 0.15
+    },
+    "Cooled30": {
+     "top left": 0.84,
+     "top right": 0.851,
+     "bottom left": 0.858,
+     "bottom right": 0.839,
+     "top": 0.188,
+     "bottom": 0.203,
+     "left": 0.21,
+     "right": 0.205
+    }
+   }
+  },
+  "Hygrometer_Modified": {
+   "step": "Hygrometer_Mount_Modified.step",
+   "corners_let_go": false,
+   "reference": {
+    "Bed65": {
+     "top left": 0.002,
+     "top right": 0.002,
+     "bottom left": 0.002,
+     "bottom right": 0.002,
+     "top": 0.001,
+     "bottom": 0.005,
+     "left": 0.001,
+     "right": 0.001
+    },
+    "Cooled30": {
+     "top left": 0.118,
+     "top right": 0.132,
+     "bottom left": 0.201,
+     "bottom right": 0.183,
+     "top": 0.066,
+     "bottom": 0.083,
+     "left": 0.154,
+     "right": 0.144
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+plate,version,state,top left corner_mm,top right corner_mm,bottom left corner_mm,bottom right corner_mm,"top side, highest in its middle 60 mm_mm","bottom side, highest in its middle 60 mm_mm","left side, highest in its middle 60 mm_mm","right side, highest in its middle 60 mm_mm",highest anywhere_mm
+Thermometer,Original,Bed65,1.153,1.151,1.101,1.106,0.164,0.152,0.150,0.150,1.153
+Thermometer,Original,Cooled30,0.857,0.856,0.820,0.837,0.196,0.184,0.207,0.211,0.857
+VOC,Original,Bed65,1.166,1.166,1.126,1.125,0.162,0.141,0.156,0.156,1.166
+VOC,Original,Cooled30,0.847,0.847,0.810,0.809,0.197,0.166,0.193,0.193,0.847
+Hygrometer,Original,Bed65,1.153,1.156,1.104,1.105,0.165,0.151,0.150,0.150,1.156
+Hygrometer,Original,Cooled30,0.840,0.851,0.858,0.839,0.188,0.203,0.210,0.205,0.858
+Thermometer,Modified,Bed65,0.002,0.002,0.002,0.002,0.001,0.005,0.001,0.001,0.012
+Thermometer,Modified,Cooled30,0.141,0.147,0.167,0.176,0.076,0.063,0.141,0.147,0.176
+VOC,Modified,Bed65,0.002,0.002,0.002,0.002,0.001,0.005,0.001,0.001,0.008
+VOC,Modified,Cooled30,0.150,0.150,0.143,0.143,0.094,0.053,0.099,0.098,0.150
+Hygrometer,Modified,Bed65,0.002,0.002,0.002,0.002,0.001,0.005,0.001,0.001,0.008
+Hygrometer,Modified,Cooled30,0.118,0.132,0.201,0.183,0.066,0.083,0.154,0.144,0.201

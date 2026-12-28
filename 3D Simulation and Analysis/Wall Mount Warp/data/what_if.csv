@@ -1,0 +1,9 @@
+"original thermometer plate, one thing changed",on the bed: worst corner_mm,on the bed: highest side_mm,cooled: worst corner_mm,cooled: highest side_mm
+as analysed,1.17,0.17,0.87,0.21
+"bed at 60 C, corners let go at 4.2 mm",1.69,0.25,1.45,0.33
+"bed at 70 C, corners let go at 5.8 mm",0.87,0.13,0.53,0.13
+"room at 25 C, corners let go at 4.6 mm",1.53,0.22,1.20,0.27
+corners loose over 75 mm,0.96,0.09,0.72,0.16
+corners loose over 65 mm,0.76,0.03,0.59,0.13
+let go at 4 mm of height,1.61,0.23,1.32,0.28
+let go at 6 mm of height,0.79,0.12,0.47,0.16
