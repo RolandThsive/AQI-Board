@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wall mount warp</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#1b1e22,#f1f2f3);--soft:light-dark(#5a6068,#a9b0b8);--stage:light-dark(#efece7,#1f2327);--line:light-dark(#dcd9d3,#343a41);--pick:light-dark(#23272d,#f1f2f3);--pickink:light-dark(#ffffff,#15171a);--hot:light-dark(#d9531e,#ff8a5c);--cold:light-dark(#2777b8,#6fb7ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;touch-action:manipulation}
+button:focus-visible,model-viewer:focus-visible{outline:3px solid var(--cold);outline-offset:2px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{max-width:1320px;margin:0 auto;padding:clamp(18px,3vw,34px) clamp(16px,3vw,34px) 40px;display:grid;gap:18px clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "mounts" "stage" "plates" "looks" "note"}
+header{grid-area:head}header p{margin:8px 0 0;color:var(--soft);max-width:62ch}
+.seg{display:flex;gap:4px;background:var(--stage);border-radius:12px;padding:4px}
+.seg button{flex:1 1 auto;border-radius:9px;padding:0 8px;font-weight:650;font-size:15px}#look button,#size button{flex-basis:0}
+.seg button[aria-pressed=true]{background:var(--pick);color:var(--pickink)}
+#mounts{grid-area:mounts;align-self:start}
+@media(min-width:920px){main{grid-template-columns:minmax(0,1fr) 372px;grid-template-rows:auto auto auto auto 1fr;grid-template-areas:"stage head" "stage mounts" "stage plates" "stage looks" "note note"}}
+</style>
+<main>
+<header>
+<h1>How the wall mounts warp</h1>
+<p>Thermometer, VOC and hygrometer mount in PLA, 180 × 180 × 7 mm, right after printing and once cooled down.</p>
+</header>
+<div id="mounts" class="seg" role="group" aria-label="Mount"></div>
+<style>
+#stage{grid-area:stage;position:relative;background:var(--stage);border-radius:18px;overflow:hidden;height:clamp(340px,104vw,600px);display:grid;grid-template-rows:minmax(0,1fr) auto}
+model-viewer{display:block;width:100%;height:100%;background:transparent;--progress-bar-height:0px}
+#bar{position:absolute;inset:0 auto auto 0;height:4px;width:0;background:var(--hot);transition:width .15s,opacity .3s}
+#say{margin:0;padding:6px 18px 14px;font-size:15px}
+#say b{font-weight:650}
+@media(min-width:920px){#stage{height:clamp(520px,calc(100vh - 150px),780px)}}
+</style>
+<section id="stage" aria-label="3D model">
+<model-viewer id="mv" alt="Animated 3D model of the chosen wall mount" camera-target="-0.009m 0.008m 0.05m" min-camera-orbit="auto auto 0.25m" max-camera-orbit="auto auto 1.2m" field-of-view="30deg" camera-controls touch-action="pan-y" interaction-prompt="none" animation-crossfade-duration="0" shadow-intensity="0" tone-mapping="neutral"></model-viewer>
+<div id="bar"></div>
+<p id="say" aria-live="polite">Loading the 3D viewer…</p>
+</section>
+<style>
+#plates{grid-area:plates;display:grid;gap:4px}
+#plates h2,#looks h2{font-size:14px;font-weight:500;color:var(--soft);margin:0 0 4px}
+#plates h2{display:flex;justify-content:space-between}
+.plate{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;text-align:start;padding:10px 12px 12px;border-radius:12px;align-items:baseline}
+.plate strong{font-weight:650}.plate span{font-weight:650;font-variant-numeric:tabular-nums}
+.plate i{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden;display:block}
+.plate i::before{content:"";display:block;height:100%;width:var(--w);border-radius:4px;background:var(--c)}
+.plate[aria-pressed=true]{background:var(--pick);color:var(--pickink)}.plate[aria-pressed=true] i{background:color-mix(in srgb,var(--pickink) 22%,transparent)}
+.plate[aria-pressed=false]:hover{background:var(--stage)}
+#looks{grid-area:looks;display:grid;gap:12px;align-content:start}
+.row{display:flex;gap:8px}.row button{flex:1;border:1px solid var(--line);border-radius:10px;font-weight:500;padding:0 12px}
+@media(min-width:600px) and (max-width:919px){#stage{height:clamp(340px,46vh,520px)}#plates{grid-template-columns:repeat(2,minmax(0,1fr))}#plates h2,.row{grid-column:1/-1}#looks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="plates" aria-label="Plate"></section>
+<section id="looks">
+<div><h2>Look</h2><div id="look" class="seg" role="group" aria-label="Look"></div></div>
+<div><h2>Warp drawn</h2><div id="size" class="seg" role="group" aria-label="Warp drawn"></div></div>
+<div class="row"><button id="play" type="button">Pause</button><button id="home" type="button">Reset view</button></div>
+</section>
+<style>#note{grid-area:note;margin:6px 0 0;color:var(--soft);font-size:14.5px;max-width:92ch}</style>
+<p id="note">You look at the back of the plate as it lies on the bed, its bottom edge towards you. The colour is the lift, from blue (flat) to red (1.2 mm); the numbers on the bed are millimetres at the four corners and in the middle 60 mm of each side. Original is 7 mm thick up to the edge; modified has a 1.6 mm thin edge all round. Computed layer by layer and tuned to two prints: an original with its corners up by about 1 mm and a modified one with no warp.</p>
+</main>
+<script>/* load the pictures inside the GLBs as plain images, which also works on pages with strict security settings */ window.createImageBitmap=undefined;</script>
+<script>
+{
+const $=i=>document.getElementById(i),mv=$('mv');
+const MOUNTS=[['thermometer','Thermometer'],['voc','VOC'],['hygrometer','Hygrometer']];
+const PLATES=[['original-bed','Original, on the 65 °C bed','Original_Warp_65C_Bed','--hot'],['original-cooled','Original, cooled to 30 °C','Original_Warp_Cooled_30C','--cold'],['modified-bed','Modified, on the 65 °C bed','Modified_Warp_65C_Bed','--hot'],['modified-cooled','Modified, cooled to 30 °C','Modified_Warp_Cooled_30C','--cold']];
+// highest corner, highest point in the middle 60 mm of a side, mm
+const LIFT={thermometer:[[1.153,.164],[.857,.211],[.002,.005],[.176,.147]],voc:[[1.166,.162],[.847,.197],[.002,.005],[.150,.099]],hygrometer:[[1.156,.165],[.858,.210],[.002,.005],[.201,.154]]};
+const LOOKS=[['surface','Whole surface'],['wireframe','Wireframe']],SIZES=[['Warp 15 times larger','15 times larger'],['Warp real size','Real size']];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let now={mount:'thermometer',plate:'original-bed',look:'surface',size:SIZES[0][0]},playing=!still,keep=null,shown='';
+const mm=v=>v.toFixed(2),start=()=>`-28deg 44deg ${mv.clientWidth<1.15*mv.clientHeight?.65:.55}m`;
+mv.cameraOrbit=start();mv.setAttribute('camera-orbit',start());
+function readHash(){const m=location.hash.slice(1).match(/^(thermometer|voc|hygrometer)-((?:original|modified)-(?:bed|cooled))(-wireframe)?$/);if(m)Object.assign(now,{mount:m[1],plate:m[2],look:m[3]?'wireframe':'surface'})}
+function seg(id,list,key){$(id).innerHTML=list.map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="${now[key]===v}">${t}</button>`).join('')}
+function draw(){
+  seg('mounts',MOUNTS,'mount');seg('look',LOOKS,'look');seg('size',SIZES,'size');
+  $('plates').innerHTML='<h2><span>Plate</span><span>Highest corner</span></h2>'+PLATES.map(([v,t,,c],i)=>`<button type="button" class="plate" data-v="${v}" aria-pressed="${now.plate===v}" style="--c:var(${c});--w:${(LIFT[now.mount][i][0]/1.2*100).toFixed(1)}%"><strong>${t}</strong><span>${mm(LIFT[now.mount][i][0])} mm</span><i></i></button>`).join('');
+  $('play').textContent=playing?'Pause':'Play';
+}
+function words(){
+  const i=PLATES.findIndex(p=>p[0]===now.plate),[c,s]=LIFT[now.mount][i],name=MOUNTS.find(m=>m[0]===now.mount)[1];
+  $('say').className='';$('say').innerHTML=`<b>${name}, ${PLATES[i][1].replace('Original','original').replace('Modified','modified')}.</b> `+(c<.02?'Flat on the bed.':`Corners up to ${mm(c)} mm, sides up to ${mm(s)} mm.`);
+}
+function show(){
+  draw();const p=PLATES.find(q=>q[0]===now.plate),src=`../3D_models/${MOUNTS.find(m=>m[0]===now.mount)[1]}_Mount_${p[2]}${now.look==='surface'?'_Surface':''}.glb`;
+  history.replaceState(null,'','#'+now.mount+'-'+now.plate+(now.look==='wireframe'?'-wireframe':''));
+  if(src===shown){words();return}
+  if(shown&&mv.getCameraOrbit)keep=[mv.getCameraOrbit().toString(),mv.getCameraTarget().toString(),mv.getFieldOfView()+'deg'];
+  shown=src;$('bar').style.opacity=1;$('bar').style.width='4%';mv.src=src;words();
+}
+function run(){mv.animationName=now.size;if(playing)mv.play();else{mv.play();mv.pause()}}
+function press(id,key,after){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;now[key]=b.dataset.v;after();$(id).querySelector(`[data-v="${b.dataset.v}"]`).focus({preventScroll:true})})}
+press('mounts','mount',show);press('plates','plate',show);press('look','look',show);press('size','size',()=>{draw();run()});
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'Pause':'Play';playing?mv.play():mv.pause()};
+$('home').onclick=()=>{mv.cameraOrbit=start();mv.cameraTarget='-0.009m 0.008m 0.05m';mv.fieldOfView='30deg'};
+mv.addEventListener('progress',e=>{const p=e.detail.totalProgress;$('bar').style.width=Math.max(4,p*100)+'%';if(p>=1)$('bar').style.opacity=0});
+mv.addEventListener('load',()=>{if(keep){[mv.cameraOrbit,mv.cameraTarget,mv.fieldOfView]=keep;mv.jumpCameraToGoal();keep=null}run()});
+function failed(t){$('bar').style.opacity=0;$('say').className='bad';$('say').textContent=t}
+mv.addEventListener('error',()=>failed('This model could not be shown. Pick it again, or reload the page.'));
+addEventListener('hashchange',()=>{readHash();show()});
+readHash();show();
+customElements.whenDefined('model-viewer').then(()=>{window.viewerReady=true});
+setTimeout(()=>{if(!window.viewerReady)failed('The 3D viewer did not load. Check the connection and reload the page.')},20000);
+}
+</script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+</body>
+</html>

@@ -168,7 +168,7 @@ At another bed or room temperature the corners are taken to let go at the same p
 pip install numpy scipy pandas matplotlib cadquery gmsh pillow vtk
 cd "3D Simulation and Analysis/Wall Mount Warp/scripts"
 python warp_layers.py --out results                    # all six plates, about 9 minutes; also writes the tables of ../data
-python make_all_glbs.py results glb                    # the 12 GLB models and their settings files
+python make_all_glbs.py results glb                    # the 24 GLB models and their settings files
 python make_pictures.py pictures results               # figures 1, 3 and 4
 ```
 
@@ -182,4 +182,4 @@ FreeCAD: see [`freecad/README.md`](freecad/README.md). For the ParaView files, r
 | [`paraview`](paraview) | a `.vtu` result file for every plate and state, and a script that opens them warped and coloured |
 | [`data`](data) | `lifts.csv` (corners and sides), `side_profiles.csv` (every 2 mm along all four sides), `lift_by_height.csv` and `pull_by_height.csv` (after every layer), `what_if.csv` |
 | [`pictures`](pictures) | the figures |
-| [`scripts`](scripts) | everything that made them: `platewarp.py` and `warp_layers.py` (the model), `make_glb.py` and `make_all_glbs.py`, `make_pictures.py`, `add_layer_model.py`, and the template of the FreeCAD macro with `build_macro.py` |
+| [`scripts`](scripts) | everything that made them: `platewarp.py` and `warp_layers.py` (the model), `make_glb.py` (wireframe), `make_glb_surface.py` (whole surface) and `make_all_glbs.py`, `make_pictures.py`, `add_layer_model.py`, and the template of the FreeCAD macro with `build_macro.py` |

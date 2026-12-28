@@ -1,13 +1,14 @@
-"""make_all_glbs.py - the 12 GLBs of the wall mounts' warp, each with its model-viewer settings
+"""make_all_glbs.py - the GLBs of the wall mounts' warp, each with its model-viewer settings: 12 wireframes and 12 with the colour over the whole surface
 
   python3 make_all_glbs.py <folder with warp_layers.py's .npz files> <output folder>
 
-Writes NAME.glb and NAME.txt (the 47 settings of the Model Viewer Editor, one "attribute = value" per line). The posters come
+Writes NAME.glb (wireframe), NAME_Surface.glb (whole surface) and a NAME.txt for each (the 47 settings of the Model Viewer Editor, one "attribute = value" per line). The posters come
 from the editor itself: open the GLB together with its .txt there and press "Download Poster + Parameters".
 Needs numpy, scipy, cadquery, gmsh and Pillow, and the Inter font for the labels (or change the font path in make_glb.py).
 """
 import os, sys
-from make_glb import build
+from make_glb import build as wireframe
+from make_glb_surface import build as surface
 HERE = os.path.dirname(os.path.abspath(__file__)); STEPS = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'CAD', 'Step Files'))
 KEYS = """loading reveal camera-orbit camera-target field-of-view min-camera-orbit max-camera-orbit min-field-of-view
 max-field-of-view interpolation-decay camera-controls disable-pan disable-tap disable-zoom orbit-sensitivity
@@ -22,7 +23,8 @@ npz, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True)
 for mount in ('Thermometer', 'VOC', 'Hygrometer'):
     for version in ('Original', 'Modified'):
         for state, tag, line, words in (('hot', 'Warp_65C_Bed', 'On the 65 °C bed', 'on the 65 °C bed'), ('cold', 'Warp_Cooled_30C', 'Cooled to 30 °C, off the bed', 'after cooling to 30 °C')):
-            name = '%s_Mount_%s_%s' % (mount, version, tag)
-            build(os.path.join(STEPS, '%s_Mount_%s.step' % (mount, version)), os.path.join(npz, '%s_%s.npz' % (mount, version)), state, os.path.join(out, name + '.glb'), '%s mount, %s' % (mount, version.lower()), line)
-            s = dict(VIEW, alt='3D animated model of the %s %s mount, warp %s' % (version.lower(), mount if mount == 'VOC' else mount.lower(), words))
-            with open(os.path.join(out, name + '.txt'), 'w', newline='\n', encoding='utf-8') as fh: fh.write(''.join('%s = %s\n' % (k, s.get(k, 'none')) for k in KEYS))
+            for look, end in ((wireframe, ''), (surface, '_Surface')):
+                name = '%s_Mount_%s_%s%s' % (mount, version, tag, end)
+                look(os.path.join(STEPS, '%s_Mount_%s.step' % (mount, version)), os.path.join(npz, '%s_%s.npz' % (mount, version)), state, os.path.join(out, name + '.glb'), '%s mount, %s' % (mount, version.lower()), line)
+                s = dict(VIEW, alt='3D animated model of the %s %s mount, warp %s' % (version.lower(), mount if mount == 'VOC' else mount.lower(), words))
+                with open(os.path.join(out, name + '.txt'), 'w', newline='\n', encoding='utf-8') as fh: fh.write(''.join('%s = %s\n' % (k, s.get(k, 'none')) for k in KEYS))
