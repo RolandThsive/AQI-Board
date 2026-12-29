@@ -4,7 +4,7 @@ Everything that `WallMount_Warp_FEM.FCMacro` puts on the plates, to check it or 
 
 ## Conventions
 
-- **Coordinates** are those of the STEP files in `CAD/Step Files`: x along the plate, z up the wall, y through the thickness. The front face is at y = −7 and lies on the print bed, the back is at y = 0. The thermometer mount runs from x = −360 to −180, the VOC mount from −180 to 0 and the hygrometer mount from 0 to 180; z runs from −90 to 90 on all of them.
+- **Coordinates** are those of the STEP files in [`Step Files`](../Step%20Files): x along the plate, z up the wall, y through the thickness. The front face is at y = −7 and lies on the print bed, the back is at y = 0. The thermometer mount runs from x = −360 to −180, the VOC mount from −180 to 0 and the hygrometer mount from 0 to 180; z runs from −90 to 90 on all of them.
 - **Left and right** are seen from the front of the mounted plate: left is low x, top is high z.
 - **Units**: mm, MPa, °C. FreeCAD's temperature fields want K (30 °C = 303.15 K, 65 °C = 338.15 K).
 

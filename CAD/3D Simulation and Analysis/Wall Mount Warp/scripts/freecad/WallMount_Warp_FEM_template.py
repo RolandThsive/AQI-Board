@@ -15,7 +15,7 @@ Needs FreeCAD 1.0 or newer; Gmsh and CalculiX come with the FreeCAD installers.
 
 How to use
   1. Keep this file in 'AQI-Board/CAD/3D Simulation and Analysis/Wall Mount Warp/freecad', so it finds the plates in
-     'AQI-Board/CAD/Step Files'; or set STEPS_DIR below.
+     'Wall Mount Warp/Step Files'; or set STEPS_DIR below.
   2. Choose PLATES and STATES below.
   3. FreeCAD window: Macro > Macros... > select this file > Execute. The analyses appear in the model tree, meshed.
      For each one: double-click its CalculiX solver > Write .inp file > Run CalculiX, then open the result.
@@ -32,7 +32,7 @@ from FreeCAD import Vector
 from BOPTools import SplitAPI
 
 # ------------------------------------------------------------------ settings
-STEPS_DIR = ''                      # folder with the plates' STEP files; empty: 'CAD/Step Files' is searched near this macro
+STEPS_DIR = ''                      # folder with the plates' STEP files; empty: 'Step Files' is searched near this macro
 PLATES = ['Thermometer_Original']   # any of 'Thermometer_Original', 'Thermometer_Modified', 'VOC_Original', 'VOC_Modified',
                                     # 'Hygrometer_Original', 'Hygrometer_Modified'
 STATES = ['Bed65', 'Cooled30']      # which of the two analyses to build
@@ -66,11 +66,10 @@ def steps_dir():
         return STEPS_DIR
     here = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd()
     for up in ('', '..', os.path.join('..', '..'), os.path.join('..', '..', '..')):
-        for name in (os.path.join('CAD', 'Step Files'), 'Step Files'):
-            cand = os.path.normpath(os.path.join(here, up, name))
-            if os.path.isfile(os.path.join(cand, DATA['plates']['Thermometer_Original']['step'])):
-                return cand
-    raise RuntimeError("The plates' STEP files were not found ('CAD/Step Files' up to three folders above this macro): set STEPS_DIR")
+        cand = os.path.normpath(os.path.join(here, up, 'Step Files'))
+        if os.path.isfile(os.path.join(cand, DATA['plates']['Thermometer_Original']['step'])):
+            return cand
+    raise RuntimeError("The plates' STEP files were not found ('Step Files' up to three folders above this macro): set STEPS_DIR")
 
 
 def cut_plate(name):

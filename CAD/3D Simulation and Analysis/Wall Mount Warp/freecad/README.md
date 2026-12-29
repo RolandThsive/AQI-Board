@@ -17,7 +17,7 @@ This folder sets up the two warp analyses of [the report](../README.md) in FreeC
 
 ## Quick start (FreeCAD window)
 
-1. Keep the repository as it is: the macro finds the plates in `CAD/Step Files`, looking up to three folders above itself. Elsewhere, set `STEPS_DIR` at the top of the macro to that folder.
+1. Keep this folder as it is: the macro finds the plates in [`Step Files`](../Step%20Files), looking up to three folders above itself. Elsewhere, set `STEPS_DIR` at the top of the macro to that folder.
 2. Use FreeCAD 1.0 or newer; Gmsh and CalculiX come with the FreeCAD installers.
 3. Open the macro (Macro > Macros..., pick `WallMount_Warp_FEM.FCMacro`, Edit), set `PLATES` and `STATES` at the top, then Execute.
 4. The model tree gets one analysis per plate and state, already meshed. For each: double-click its CalculiX solver, press **Write .inp file**, then **Run CalculiX**, close, and double-click the result. Show the displacement and pull the slider to draw the warp larger.

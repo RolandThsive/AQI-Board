@@ -9,7 +9,7 @@ Needs numpy, scipy, cadquery, gmsh and Pillow, and the Inter font for the labels
 import os, sys
 from make_glb import build as wireframe
 from make_glb_surface import build as surface
-HERE = os.path.dirname(os.path.abspath(__file__)); STEPS = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'Step Files'))
+HERE = os.path.dirname(os.path.abspath(__file__)); STEPS = os.path.normpath(os.path.join(HERE, '..', 'Step Files'))
 KEYS = """loading reveal camera-orbit camera-target field-of-view min-camera-orbit max-camera-orbit min-field-of-view
 max-field-of-view interpolation-decay camera-controls disable-pan disable-tap disable-zoom orbit-sensitivity
 zoom-sensitivity pan-sensitivity touch-action interaction-prompt interaction-prompt-style interaction-prompt-threshold

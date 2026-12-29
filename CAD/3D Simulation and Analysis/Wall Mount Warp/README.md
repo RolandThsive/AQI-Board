@@ -12,7 +12,7 @@ Every plate is analysed twice:
 
 > **Status:** a computer model, tuned to what two prints did: the original thermometer mount warped at its four corners only, by about 1 mm, and the modified hygrometer mount came out with no warp at all. The other four plates are computed the same way and have not been checked against a print.
 
-The animated models are in [`CAD/GLTF Files`](../../GLTF%20Files/README.md), the plates in [`CAD/Step Files`](../../Step%20Files).
+The animated models are in [`CAD/GLTF Files`](../../GLTF%20Files/README.md), the plates in [`Step Files`](Step%20Files). Today's plates, with all their parts and hardware, are in [`CAD/Step Files`](../../Step%20Files/README.md).
 
 ![The lift of all six plates](pictures/01_lift_maps.png)
 
@@ -178,6 +178,7 @@ FreeCAD: see [`freecad/README.md`](freecad/README.md). For the ParaView files, r
 
 | Folder | What is in it |
 |---|---|
+| [`Step Files`](Step%20Files) | the six plates that were analysed: every mount as Original and as Modified |
 | [`freecad`](freecad) | the FreeCAD FEM macro, its load sheet, and FreeCAD's results next to the layer-by-layer model |
 | [`paraview`](paraview) | a `.vtu` result file for every plate and state, and a script that opens them warped and coloured |
 | [`data`](data) | `lifts.csv` (corners and sides), `side_profiles.csv` (every 2 mm along all four sides), `lift_by_height.csv` and `pull_by_height.csv` (after every layer), `what_if.csv` |

@@ -2,7 +2,7 @@
 
 24 GLB models: how the three wall mounts (thermometer, VOC, hygrometer) warp on the print bed. Each mount is there in two versions, original and modified, and in two states: on the 65 °C bed right after printing, and cooled down to 30 °C. And every one comes in two looks: with the colour over the whole surface (`…_Surface.glb`), and as a wireframe.
 
-[STEP files](../Step%20Files) · [The warp analysis behind them](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/README.md)
+[STEP files](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/Step%20Files) · [The warp analysis behind them](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/README.md)
 
 The folders have the same names as in the [VOC meter repo](https://github.com/RolandThsive/Volatile-Organic-Compounds/tree/main/CAD/GLTF%20Files):
 
