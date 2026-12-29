@@ -2,6 +2,8 @@
 
 The three wall mounts of the AQI Board (thermometer, VOC, hygrometer): every printed part, all the hardware, and the assemblies.
 
+![The three wall mounts from the back, rendered in Blender](../../Pictures/Blender%20Renders/With%20Hardware/Assemblies/Assembly_AQI_Board_Wall_Mounts_WithHardware_Back.jpg)
+
 ```
 Step Files/
 ├── With Hardware/
@@ -22,6 +24,8 @@ Every part keeps its place, so parts opened together line up as in the assembly.
 | Thermometer mount | [STEP](With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Thermometer_Mount_WithHardware.step) | [STEP](Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Thermometer_Mount_WithoutHardware.step) |
 | VOC mount | [STEP](With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_VOC_Mount_WithHardware.step) | [STEP](Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_VOC_Mount_WithoutHardware.step) |
 | Hygrometer mount | [STEP](With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Hygrometer_Mount_WithHardware.step) | [STEP](Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Hygrometer_Mount_WithoutHardware.step) |
+
+Every assembly with hardware has pictures with the same name as its STEP file, in the same folders, from the front and from the back: rendered in Blender under [`Pictures/Blender Renders`](../../Pictures/Blender%20Renders), and in CAD style from FreeCAD under [`Pictures/FreeCAD Renders`](../../Pictures/FreeCAD%20Renders).
 
 ## Printed parts
 
