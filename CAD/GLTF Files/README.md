@@ -1,19 +1,20 @@
 # 3D models for the web
 
-24 GLB models: how the three wall mounts (thermometer, VOC, hygrometer) warp on the print bed. Each mount is there in two versions, original and modified, and in two states: on the 65 °C bed right after printing, and cooled down to 30 °C. And every one comes in two looks: with the colour over the whole surface (`…_Surface.glb`), and as a wireframe.
+25 GLB models. One is the [full assembly](#full-assembly) of the three wall mounts (thermometer, VOC, hygrometer). The other 24 show how the mounts warp on the print bed. Each mount is there in two versions, original and modified, and in two states: on the 65 °C bed right after printing, and cooled down to 30 °C. And every one comes in two looks: with the colour over the whole surface (`…_Surface.glb`), and as a wireframe.
 
-[STEP files](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/Step%20Files) · [The warp analysis behind them](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/README.md)
+[STEP files of the board](../Step%20Files) · [STEP files of the warp models](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/Step%20Files) · [The warp analysis behind them](../3D%20Simulation%20and%20Analysis/Wall%20Mount%20Warp/README.md)
 
 The folders have the same names as in the [VOC meter repo](https://github.com/RolandThsive/Volatile-Organic-Compounds/tree/main/CAD/GLTF%20Files):
 
 - `3D_models`: the GLB files
 - `ModelParameters`: the model-viewer settings of each GLB, one text file each
 - `Posters`: the still picture that shows while a GLB loads
-- `Viewer`: a page that shows them all, with buttons to switch between them
+- `Viewer`: a page that shows all the warp models, with buttons to switch between them
 
-The first three are sorted the same way inside, by mount and version:
+The first three are sorted the same way inside:
 
 ```
+Full Assembly/
 Thermometer Mount/   Original/   Modified/
 VOC Mount/           Original/   Modified/
 Hygrometer Mount/    Original/   Modified/
@@ -21,7 +22,15 @@ Hygrometer Mount/    Original/   Modified/
 
 ---
 
-## What you see
+## Full assembly
+
+[Assembly_AQI_Board_Wall_Mounts_WithHardware.glb](3D_models/Full%20Assembly/Assembly_AQI_Board_Wall_Mounts_WithHardware.glb) (1.7 MB): the whole board, seen from the front. It has the same parts, names and places as its [STEP file](../Step%20Files/With%20Hardware/Assemblies/Assembly_AQI_Board_Wall_Mounts_WithHardware.step), with all the hardware, in real size: 546 x 180 mm. The plates are marble PLA, the fixtures copper silk PLA, and the brackets, glue-on pieces and gap fillers are black.
+
+It has no poster yet.
+
+---
+
+## The warp models
 
 You look at the back of the plate as it lies on the bed, with its bottom edge towards you. So its left side, seen from the front on the wall, is on the right here. The colour runs smoothly from blue (flat) to red (1.2 mm up); the wireframes show it on the plate's edges and a 6 mm grid. The numbers next to the plate are millimetres at the four corners and the highest point in the middle 60 mm of each side.
 
